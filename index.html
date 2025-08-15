@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nishshar'ee — Toko Busana Muslim Kekinian</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-wrap" aria-hidden="true">
+        <!-- simple SVG logo -->
+        <svg class="logo" viewBox="0 0 100 100" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="48" fill="#C77A4B"/>
+          <text x="50" y="57" text-anchor="middle" font-family="Arial" font-size="28" fill="white">N</text>
+        </svg>
+      </div>
+      <div>
+        <h1>Nishshar'ee</h1>
+        <small class="owner">oleh <a href="https://nishajournaling.github.io" target="_blank">nishajournaling.github.io</a></small>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button id="cartBtn" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Busana Muslim Kekinian & Syar'i</h2>
+        <p>Model terbaru, nyaman, bahan berkualitas dengan harga standar. Tersedia untuk semua usia.</p>
+        <a class="cta" href="#products">Belanja Sekarang</a>
+      </div>
+      <div class="hero-right">
+        <div class="slider" id="mainSlider">
+          <!-- slides will be injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <h3>Produk Terlaris</h3>
+      <div class="product-slider" id="productSlider">
+        <!-- product cards injected by JS -->
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <img src="assets/svg/fast-delivery.svg" alt="fast" />
+        <h4>Pengiriman Cepat</h4>
+        <p>Bayar & barang sampai cepat ke Bekasi - Bantargebang.</p>
+      </div>
+      <div class="feature">
+        <img src="assets/svg/quality.svg" alt="quality" />
+        <h4>Kualitas Terjamin</h4>
+        <p>Bahan nyaman, jahitan rapi.</p>
+      </div>
+      <div class="feature">
+        <img src="assets/svg/support.svg" alt="support" />
+        <h4>Layanan Pelanggan</h4>
+        <p>CS siap membantu via chat.</p>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h3>Testimoni Pelanggan</h3>
+      <div id="testiList" class="testi-list">
+        <!-- injected testimonials -->
+      </div>
+      <form id="testiForm" class="testi-form">
+        <h4>Tinggalkan Testimoni</h4>
+        <input id="nameInput" placeholder="Nama (wajib)" required />
+        <textarea id="msgInput" placeholder="Pendapatmu tentang produk..." required></textarea>
+        <button type="submit">Kirim Testimoni</button>
+      </form>
+    </section>
+
+    <section class="checkout-summary" id="checkoutSection" aria-hidden="true">
+      <h3>Keranjang & Checkout</h3>
+      <div id="cartItems"></div>
+      <div class="checkout-actions">
+        <button id="clearCart">Kosongkan Keranjang</button>
+        <button id="checkoutBtn" class="primary">Checkout</button>
+      </div>
+      <div class="address">
+        <h4>Alamat Toko</h4>
+        <p>Bekasi, Bantargebang, Jl. Naroggong</p>
+      </div>
+    </section>
+
+    <section class="feedback">
+      <h3>Kritik & Saran</h3>
+      <p>Silakan berikan masukan demi peningkatan layanan kami.</p>
+      <form id="feedbackForm">
+        <input id="fbName" placeholder="Nama (opsional)" />
+        <textarea id="fbMsg" placeholder="Kritik atau saran..." required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> Nishshar'ee — Toko Busana Muslim. Alamat: Bekasi, Bantargebang, Jl. Naroggong.</small>
+  </footer>
+
+  <!-- background audio -->
+  <audio id="bgAudio" src="assets/music/background.wav" loop></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>

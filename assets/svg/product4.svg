@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="18" fill="#fff7f2"/>
+  <g transform="translate(20,20)">
+    <rect x="40" y="28" width="80" height="120" rx="12" fill="#c77a4b"/>
+    <text x="48" y="160" font-size="12" fill="#fff6eb">Modern</text>
+  </g>
+</svg>

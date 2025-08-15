@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="18" fill="#fff7ee"/>
+  <g transform="translate(24,16)">
+    <ellipse cx="80" cy="50" rx="60" ry="40" fill="#fff0e0"/>
+    <rect x="40" y="80" width="80" height="90" rx="12" fill="#f6e0cf"/>
+    <text x="42" y="170" font-size="12" fill="#c77a4b">Khimar</text>
+  </g>
+</svg>
